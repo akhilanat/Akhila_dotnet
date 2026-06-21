@@ -1,0 +1,20 @@
+<div class="container mt-4">
+  <h2>Hotel Search</h2>
+
+  <input class="form-control mb-2" [(ngModel)]="destination" placeholder="Destination">
+  <input class="form-control mb-2" type="date" [(ngModel)]="checkIn">
+  <input class="form-control mb-2" type="date" [(ngModel)]="checkOut">
+
+  <button class="btn btn-primary" (click)="search()">
+    Search
+  </button>
+
+  <hr>
+
+  <div *ngFor="let room of rooms" class="card p-3 mb-2">
+    <h5>{{room.provider}}</h5>
+    <p>Room ID: {{room.roomId}}</p>
+    <p>Total Price: ₹{{room.totalPrice}}</p>
+    <p>Per Night: ₹{{room.perNightRate}}</p>
+  </div>
+</div>

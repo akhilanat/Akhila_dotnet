@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "BWkL+aCzmEtQ9apHxfsf/viWIZDxff2TXadNwpuCYkE=",
+  "Source": "HotelStay.Api",
+  "BasePath": "_content/HotelStay.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

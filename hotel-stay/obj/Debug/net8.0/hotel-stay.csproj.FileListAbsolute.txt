@@ -1,0 +1,5 @@
+D:\dn\hotel-stay\obj\Debug\net8.0\hotel-stay.GeneratedMSBuildEditorConfig.editorconfig
+D:\dn\hotel-stay\obj\Debug\net8.0\hotel-stay.AssemblyInfoInputs.cache
+D:\dn\hotel-stay\obj\Debug\net8.0\hotel-stay.AssemblyInfo.cs
+D:\dn\hotel-stay\obj\Debug\net8.0\hotel-stay.csproj.CoreCompileInputs.cache
+D:\dn\hotel-stay\obj\Debug\net8.0\hotel-stay.MvcApplicationPartsAssemblyInfo.cache
